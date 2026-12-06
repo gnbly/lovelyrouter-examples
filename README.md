@@ -1,5 +1,7 @@
 # Lovely Router examples
 
+[![Lovely Router MCP connector](https://glama.ai/mcp/connectors/com.lovelyrouter/mcp/badges/score.svg)](https://glama.ai/mcp/connectors/com.lovelyrouter/mcp)
+
 Small, runnable examples for [Lovely Router](https://lovelyrouter.com): two remote MCP servers (data tools + hosted cloud browser), pay-per-result web data tools, a browser agent, video character swap, plus Claude, GPT, Gemini and hosted open-weight models on one prepaid key.
 
 Each folder has a README, runs with one command and prints what the run cost (or, where the API response has no cost field, the request id to look the charge up). Create a key at https://lovelyrouter.com/signup (top up from $5, no subscription; see https://lovelyrouter.com/pricing), then:
