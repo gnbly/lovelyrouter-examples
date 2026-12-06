@@ -1,0 +1,16 @@
+version: 1.2.1
+cache: true
+endpoints:
+  custom:
+    - name: "Lovely Router"
+      apiKey: "${LOVELY_API_KEY}"
+      baseURL: "https://lovelyrouter.com/v1"
+      models:
+        default:
+          - "claude-sonnet-5.5"
+          - "claude-opus-5.5"
+          - "gpt-6.2-astra"
+          - "gemini-3.8-flash"
+        fetch: true
+      titleConvo: true
+      titleModel: "claude-haiku-5.5"
